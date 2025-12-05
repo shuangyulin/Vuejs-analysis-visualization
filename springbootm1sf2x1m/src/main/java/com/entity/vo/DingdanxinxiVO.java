@@ -1,0 +1,311 @@
+package com.entity.vo;
+
+import com.entity.DingdanxinxiEntity;
+
+import com.baomidou.mybatisplus.annotations.TableName;
+import java.util.Date;
+import org.springframework.format.annotation.DateTimeFormat;
+
+import com.fasterxml.jackson.annotation.JsonFormat;
+import java.io.Serializable;
+ 
+
+/**
+ * 订单信息
+ * @author 
+ * @email 
+ * @date 2024-09-20 17:32:12
+ */
+public class DingdanxinxiVO  implements Serializable {
+	private static final long serialVersionUID = 1L;
+
+	 			
+	/**
+	 * 景点名称
+	 */
+	
+	private String jingdianmingcheng;
+		
+	/**
+	 * 景点类型
+	 */
+	
+	private String jingdianleixing;
+		
+	/**
+	 * 图片
+	 */
+	
+	private String tupian;
+		
+	/**
+	 * 票价
+	 */
+	
+	private Double piaojia;
+		
+	/**
+	 * 票数
+	 */
+	
+	private Integer piaoshu;
+		
+	/**
+	 * 总价格
+	 */
+	
+	private Double zongjiage;
+		
+	/**
+	 * 预定人数
+	 */
+	
+	private String yudingrenshu;
+		
+	/**
+	 * 证件类型
+	 */
+	
+	private String zhengjianleixing;
+		
+	/**
+	 * 下单时间
+	 */
+		
+	@JsonFormat(locale="zh", timezone="GMT+8", pattern="yyyy-MM-dd HH:mm:ss")
+	@DateTimeFormat 
+	private Date xiadanshijian;
+		
+	/**
+	 * 用户名
+	 */
+	
+	private String yonghuming;
+		
+	/**
+	 * 姓名
+	 */
+	
+	private String xingming;
+		
+	/**
+	 * 手机
+	 */
+	
+	private String shouji;
+		
+	/**
+	 * 是否支付
+	 */
+	
+	private String ispay;
+				
+	
+	/**
+	 * 设置：景点名称
+	 */
+	 
+	public void setJingdianmingcheng(String jingdianmingcheng) {
+		this.jingdianmingcheng = jingdianmingcheng;
+	}
+	
+	/**
+	 * 获取：景点名称
+	 */
+	public String getJingdianmingcheng() {
+		return jingdianmingcheng;
+	}
+				
+	
+	/**
+	 * 设置：景点类型
+	 */
+	 
+	public void setJingdianleixing(String jingdianleixing) {
+		this.jingdianleixing = jingdianleixing;
+	}
+	
+	/**
+	 * 获取：景点类型
+	 */
+	public String getJingdianleixing() {
+		return jingdianleixing;
+	}
+				
+	
+	/**
+	 * 设置：图片
+	 */
+	 
+	public void setTupian(String tupian) {
+		this.tupian = tupian;
+	}
+	
+	/**
+	 * 获取：图片
+	 */
+	public String getTupian() {
+		return tupian;
+	}
+				
+	
+	/**
+	 * 设置：票价
+	 */
+	 
+	public void setPiaojia(Double piaojia) {
+		this.piaojia = piaojia;
+	}
+	
+	/**
+	 * 获取：票价
+	 */
+	public Double getPiaojia() {
+		return piaojia;
+	}
+				
+	
+	/**
+	 * 设置：票数
+	 */
+	 
+	public void setPiaoshu(Integer piaoshu) {
+		this.piaoshu = piaoshu;
+	}
+	
+	/**
+	 * 获取：票数
+	 */
+	public Integer getPiaoshu() {
+		return piaoshu;
+	}
+				
+	
+	/**
+	 * 设置：总价格
+	 */
+	 
+	public void setZongjiage(Double zongjiage) {
+		this.zongjiage = zongjiage;
+	}
+	
+	/**
+	 * 获取：总价格
+	 */
+	public Double getZongjiage() {
+		return zongjiage;
+	}
+				
+	
+	/**
+	 * 设置：预定人数
+	 */
+	 
+	public void setYudingrenshu(String yudingrenshu) {
+		this.yudingrenshu = yudingrenshu;
+	}
+	
+	/**
+	 * 获取：预定人数
+	 */
+	public String getYudingrenshu() {
+		return yudingrenshu;
+	}
+				
+	
+	/**
+	 * 设置：证件类型
+	 */
+	 
+	public void setZhengjianleixing(String zhengjianleixing) {
+		this.zhengjianleixing = zhengjianleixing;
+	}
+	
+	/**
+	 * 获取：证件类型
+	 */
+	public String getZhengjianleixing() {
+		return zhengjianleixing;
+	}
+				
+	
+	/**
+	 * 设置：下单时间
+	 */
+	 
+	public void setXiadanshijian(Date xiadanshijian) {
+		this.xiadanshijian = xiadanshijian;
+	}
+	
+	/**
+	 * 获取：下单时间
+	 */
+	public Date getXiadanshijian() {
+		return xiadanshijian;
+	}
+				
+	
+	/**
+	 * 设置：用户名
+	 */
+	 
+	public void setYonghuming(String yonghuming) {
+		this.yonghuming = yonghuming;
+	}
+	
+	/**
+	 * 获取：用户名
+	 */
+	public String getYonghuming() {
+		return yonghuming;
+	}
+				
+	
+	/**
+	 * 设置：姓名
+	 */
+	 
+	public void setXingming(String xingming) {
+		this.xingming = xingming;
+	}
+	
+	/**
+	 * 获取：姓名
+	 */
+	public String getXingming() {
+		return xingming;
+	}
+				
+	
+	/**
+	 * 设置：手机
+	 */
+	 
+	public void setShouji(String shouji) {
+		this.shouji = shouji;
+	}
+	
+	/**
+	 * 获取：手机
+	 */
+	public String getShouji() {
+		return shouji;
+	}
+				
+	
+	/**
+	 * 设置：是否支付
+	 */
+	 
+	public void setIspay(String ispay) {
+		this.ispay = ispay;
+	}
+	
+	/**
+	 * 获取：是否支付
+	 */
+	public String getIspay() {
+		return ispay;
+	}
+			
+}
